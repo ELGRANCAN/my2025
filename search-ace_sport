@@ -1,6 +1,6 @@
 #EXTM3U
 # https://search-ace.stream/playlist?category=sport
-# ACTUALIZADO EL 19/11/2026
+# ACTUALIZADO EL 01/12/2026 (178 canales)
 #EXTINF:-1,DAZN F1 HD
 acestream://d65257bb934b73647374224fd62d836815804be2
 #EXTINF:-1,DAZN LaLiga
@@ -81,6 +81,8 @@ acestream://22178d72e0f255dedd7e56f9474fea879289a6f1
 acestream://568ac81baafba91dc9a28a7554a1dd790fdf0c0d
 #EXTINF:-1,M. Liga de Campeones
 acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
+#EXTINF:-1,M. Liga de Campeones
+acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
 #EXTINF:-1,M. Liga de Campeones 2
 acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
 #EXTINF:-1,M. Liga de Campeones 3
@@ -98,11 +100,15 @@ acestream://8930a64ed631e26e335fc85b546f04ac678f38bf
 #EXTINF:-1,Nicktoons [PL]
 acestream://527226df82c94cefb086c52ac6bcc65aa1378856
 #EXTINF:-1,pimpletv.ru
+acestream://8442b5c7c99e5af57c2c40c1e28153072968988a
+#EXTINF:-1,pimpletv.ru
+acestream://350b2044f1c9e87e18d8fbda1bcc456c22cf9296
+#EXTINF:-1,pimpletv.ru
 acestream://016d48fb89bb9505ab3f883db1bfb3a7c0a3eccc
 #EXTINF:-1,Red Bull TV
-acestream://f84c515f96b1f94ec7ca63aec4a77ac8e0da5bbf
-#EXTINF:-1,Red Bull TV
 acestream://db5844623115405de7e02d6294b15f5bf9f6fc60
+#EXTINF:-1,Red Bull TV
+acestream://f84c515f96b1f94ec7ca63aec4a77ac8e0da5bbf
 #EXTINF:-1,Red Bull tv
 acestream://a5e41e71773883c1375518bcb221c11943276fe2
 #EXTINF:-1,TELEDEPORTE Spain
@@ -187,10 +193,10 @@ acestream://2fa5c9503f5a4ce55b41d9153ed096afbc31e4f1
 acestream://a7e4499c869037073c97deb47a50d1e7090b1c04
 #EXTINF:-1,M-1 Global HD
 acestream://f4987c5f5ac96ef23b7d4b04c12db4a39bbab63b
-#EXTINF:-1,Ocko
-acestream://da7c89b9867d934bc07f7d8c6c3dcd96e16b7728
 #EXTINF:-1,Óčko
 acestream://20a46e1e34a6b72cf0c3ba0c758b83ecb0891073
+#EXTINF:-1,Ocko
+acestream://da7c89b9867d934bc07f7d8c6c3dcd96e16b7728
 #EXTINF:-1,ORF SPORT+ HD [DE]
 acestream://0dfa37340ca0300a41f7a78bd3a0f024c3296974
 #EXTINF:-1,Polsat Sport [PL]
@@ -276,9 +282,9 @@ acestream://7228ef1cbcd984537707207a9357d1209ea03da5
 #EXTINF:-1,Turkmenistan Sport
 acestream://9bec6a4c3398e44d20a5df038ceceb92b5999a15
 #EXTINF:-1,Türkmenistan Sport
-acestream://5461234735ad77843f1317156bff56f8da434238
-#EXTINF:-1,Türkmenistan Sport
 acestream://96bc2590eefae84a4536123294370aa4e8aa285c
+#EXTINF:-1,Türkmenistan Sport
+acestream://5461234735ad77843f1317156bff56f8da434238
 #EXTINF:-1,TVP Sport HD [PL]
 acestream://d6f0a6377c31f68b1c1c071e0a8f9f105a455867
 #EXTINF:-1,UFC HD [RU]
@@ -296,13 +302,13 @@ acestream://7e515477cf191b1e4e33c7151c7cf84925f16780
 #EXTINF:-1,Авто Плюс [RU]
 acestream://c3ff9e5243014a19c3cee52159d68fd750eeecb9
 #EXTINF:-1,Астрахань.Ru Sport
-acestream://72dec1d5279a68ef4a82a5d02d63d981765ad5aa
-#EXTINF:-1,Астрахань.Ru Sport
-acestream://b9370d6506700290bf0f02a264fcd43f3094ba11
-#EXTINF:-1,Астрахань.Ru Sport
 acestream://e9625730643fa4496d2498757e43c7106d8abdfe
 #EXTINF:-1,Астрахань.Ru Sport
 acestream://0f8c7fb529e32def82bba992e5b1b4b06627290b
+#EXTINF:-1,Астрахань.Ru Sport
+acestream://72dec1d5279a68ef4a82a5d02d63d981765ad5aa
+#EXTINF:-1,Астрахань.Ru Sport
+acestream://b9370d6506700290bf0f02a264fcd43f3094ba11
 #EXTINF:-1,Беларусь 5
 acestream://3e1f6de8444abb15efeadb97952d6324e5b6ed9f
 #EXTINF:-1,Бокс ТВ [RU]
@@ -331,6 +337,8 @@ acestream://4b7c5f21b435d79c823e47572655a9c157a3ba12
 acestream://ef9c77bd94783448b8edb552109f5f15b2bd82d1
 #EXTINF:-1,Матч! ТВ HD [RU]
 acestream://a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
+#EXTINF:-1,Первый автомобильный
+acestream://294d0726ec1df0a1b50069d813f60957d7c85cc0
 #EXTINF:-1,Русский Экстрим [RU]
 acestream://ed63659df12baa6febbe70f4125b6527aa1ae413
 #EXTINF:-1,Спортивный
