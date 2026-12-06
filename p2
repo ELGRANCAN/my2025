@@ -1,30 +1,18 @@
 { "name": "05/12/2026 (09:00)",
   "groups": [
     {
-      "name": "LISTA 01",
-      "image": "https://i.ibb.co/ccpsQrx2/cn.png",
-      "url": "https://raw.githubusercontent.com/ELGRANCAN/my2025/refs/heads/main/cn3",
-      "import": "false"
-    },
-    {
-      "name": "LISTA 02",
-      "image": "https://i.ibb.co/ccpsQrx2/cn.png",
-      "url": "https://listam3u.markellinks.app/lista.m3u",
-      "import": "false"
-    },
-	{
       "name": "EVENTOS 01",
       "image": "https://i.ibb.co/ccpsQrx2/cn.png",
-      "url": "https://raw.githubusercontent.com/ELGRANCAN/my2025/refs/heads/main/cn1",
+      "url": "https://listam3u.markellinks.app/lista.m3u",
       "import": "false"
     },
     {
       "name": "EVENTOS 02",
       "image": "https://i.ibb.co/ccpsQrx2/cn.png",
-      "url": "https://raw.githubusercontent.com/ELGRANCAN/my2025/refs/heads/main/cn2",
+      "url": "https://raw.githubusercontent.com/diegofornite1983-lgtm/Mi-lista-/refs/heads/main/lista-wiseplay.m3u",
       "import": "false"
     },
-    {
+	{
       "name": "EVENTOS 03",
       "image": "https://i.ibb.co/ccpsQrx2/cn.png",
       "url": "https://raw.githubusercontent.com/af1Series1/Tritolgia/refs/heads/main/AcesStream.IDs.m3u",
@@ -34,6 +22,18 @@
       "name": "EVENTOS 04",
       "image": "https://i.ibb.co/ccpsQrx2/cn.png",
       "url": "https://raw.githubusercontent.com/Icastresana/lista1/refs/heads/main/eventos.m3u",
+      "import": "false"
+    },
+    {
+      "name": "EVENTOS 05",
+      "image": "https://i.ibb.co/ccpsQrx2/cn.png",
+      "url": "https://raw.githubusercontent.com/ELGRANCAN/my2025/refs/heads/main/cn1",
+      "import": "false"
+    },
+    {
+      "name": "EVENTOS 06",
+      "image": "https://i.ibb.co/ccpsQrx2/cn.png",
+      "url": "https://raw.githubusercontent.com/ELGRANCAN/my2025/refs/heads/main/cn2",
       "import": "false"
     },
     {
