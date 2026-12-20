@@ -2,6 +2,12 @@
   "image": "https://i.ibb.co/fdW0V6d9/directo.png",
   "groups": [
 	{
+	  "name": "ACEARCHIVE",
+	  "image": "https://i.ibb.co/7W9xPnb/p2ptv.png",
+	  "url": "https://archive.org/download/tvonline_202311/tvonline.txt",
+	  "import": "false"
+	},
+	{
 	  "name": "ACESPORT",
 	  "image": "https://i.ibb.co/7W9xPnb/p2ptv.png",
       "url": "https://raw.githubusercontent.com/ELGRANCAN/my2025/refs/heads/main/search-ace_sport",
@@ -12,12 +18,6 @@
 	  "image": "https://i.ibb.co/7W9xPnb/p2ptv.png",
 	  "url": "https://raw.githubusercontent.com/ELGRANCAN/my2025/refs/heads/main/acestreamui",
 	  "import": "false"
-	},
-	{
-	  "name": "ACEARCHIVE",
-	  "image": "https://i.ibb.co/7W9xPnb/p2ptv.png",
-	  "url": "https://archive.org/download/tvonline_202311/tvonline.txt",
-	  "import": "false"
-	}
+	}	
   ]
 }
