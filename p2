@@ -1,4 +1,4 @@
-{ "name": "20/12/2026 (21:00)",
+{ "name": "20/12/2026 (22:00)",
   "groups": [
     {
       "name": "EVENTOS 01",
@@ -37,9 +37,9 @@
       "import": "false"
     },
     {
-      "name": "",
-      "image": "",
-      "url": "",
+      "name": "EVENTOS 07",
+      "image": "https://i.ibb.co/ccpsQrx2/cn.png",
+      "url": "http://k51qzi5uqu5di462t7j4vu4akwfhvtjhy88qbupktvoacqfqe9uforjvhyi4wr.ipns.dweb.link/hashes_acestream.m3u",
       "import": "false"
     },
     {
